@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa · Historia para Gandules</title>
+
+  <!-- Tipografias con caracter (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet: la libreria del mapa -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <!-- MarkerCluster: el plugin que agrupa marcadores cercanos -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+
+  <!-- Nuestros estilos (despues de Leaflet para poder sobreescribirlo) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="marca">
+      <a href="index.html"><img class="logo-cabecera" src="img/logo.png" alt="Historia para Gandules"></a>
+      <p class="lema">Un mapa de la historia y la geografía de Canarias</p>
+    </div>
+    <a class="enlace-ig" href="https://www.instagram.com/historiaparagandules/" target="_blank" rel="noopener">
+      @historiaparagandules
+    </a>
+  </header>
+
+  <!-- Aqui el JS pintara un "chip" por cada categoria (filtro + leyenda) -->
+  <nav class="filtros" id="filtros" aria-label="Filtrar por categoría"></nav>
+
+  <!-- El contenedor del mapa. Leaflet necesita un div con id. -->
+  <div id="mapa"></div>
+
+  <!-- Scripts de Leaflet ANTES que el nuestro, porque el nuestro los usa -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="js/mapa.js"></script>
+
+</body>
+</html>

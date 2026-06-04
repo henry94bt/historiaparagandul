@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historia para Gandules · Canarias en el mapa</title>
+  <meta name="description" content="Un mapa interactivo de la historia y la geografía de Canarias, a partir del contenido de @historiaparagandules.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --crema: #f5efe6; --arena: #e7dac6; --tinta: #1d1a17;
+      --tinta-2: #5b524a; --lava: #c1440e; --oceano: #14746f;
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "Archivo", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--sans); color: var(--tinta);
+      background: var(--crema);
+      /* Textura sutil: un degradado calido que da atmosfera en vez de un color plano */
+      background-image:
+        radial-gradient(circle at 15% 0%, rgba(193,68,14,0.07), transparent 45%),
+        radial-gradient(circle at 90% 100%, rgba(20,116,111,0.09), transparent 45%);
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+    }
+
+    .envoltorio { max-width: 920px; margin: 0 auto; padding: 0 1.5rem; width: 100%; }
+
+    /* Barra superior */
+    .barra {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.3rem 0;
+    }
+    .barra .logo-img { height: 40px; width: auto; display: block; }
+    .barra a {
+      color: var(--tinta); text-decoration: none; font-weight: 600; font-size: 0.85rem;
+      border-bottom: 2px solid var(--lava); padding-bottom: 2px;
+    }
+
+    /* Hero */
+    .hero { padding: 3.5rem 0 2rem; }
+    .sello {
+      display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--lava); margin-bottom: 1.2rem;
+    }
+    .hero h1 {
+      font-family: var(--serif); font-weight: 900;
+      font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: 0.98;
+      letter-spacing: -0.02em; margin-bottom: 1.2rem;
+    }
+    .hero h1 em { color: var(--oceano); font-style: italic; }
+    .hero .intro {
+      font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.6;
+      color: var(--tinta-2); max-width: 38rem;
+    }
+
+    /* Botones */
+    .acciones { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2.2rem; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.9rem 1.6rem; border-radius: 999px; font-weight: 600; font-size: 1rem;
+      text-decoration: none; transition: transform 0.12s, background 0.2s;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-principal { background: var(--lava); color: #fff; }
+    .btn-principal:hover { background: var(--tinta); }
+    .btn-secundario { background: transparent; color: var(--tinta); border: 2px solid var(--tinta); }
+    .btn-secundario:hover { background: var(--tinta); color: var(--crema); }
+
+    /* Cifras */
+    .cifras {
+      display: flex; flex-wrap: wrap; gap: 2.5rem; margin: 3.5rem 0;
+      padding-top: 2.5rem; border-top: 1px solid var(--arena);
+    }
+    .cifra .num { font-family: var(--serif); font-weight: 900; font-size: 2.4rem; line-height: 1; }
+    .cifra .et { font-size: 0.85rem; color: var(--tinta-2); margin-top: 0.3rem; }
+
+    /* Que es */
+    .seccion { padding: 1rem 0 3rem; max-width: 42rem; }
+    .seccion h2 { font-family: var(--serif); font-weight: 600; font-size: 1.6rem; margin-bottom: 0.9rem; }
+    .seccion p { line-height: 1.7; color: var(--tinta-2); margin-bottom: 1rem; }
+
+    /* Pie */
+    footer {
+      margin-top: auto; padding: 1.8rem 0; border-top: 2px solid var(--tinta);
+      font-size: 0.82rem; color: var(--tinta-2);
+    }
+    footer a { color: var(--tinta); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="envoltorio">
+
+    <nav class="barra">
+      <a href="index.html"><img class="logo-img" src="img/logo.png" alt="Historia para Gandules"></a>
+      <a href="https://www.instagram.com/historiaparagandules/" target="_blank" rel="noopener">@historiaparagandules ↗</a>
+    </nav>
+
+    <header class="hero">
+      <span class="sello">Historia · Geografía · Canarias</span>
+      <h1>Historia para <em>Gandules</em></h1>
+      <p class="intro">
+        Un mapa interactivo para recorrer las Islas Canarias a través de su historia:
+        el origen de los topónimos, los acontecimientos que marcaron el archipiélago,
+        sus personajes y su arquitectura. Cada punto del mapa es una historia anclada
+        al lugar exacto donde ocurrió.
+      </p>
+      <div class="acciones">
+        <a class="btn btn-principal" href="mapa.html">Explorar el mapa →</a>
+        <a class="btn btn-secundario" href="https://www.instagram.com/historiaparagandules/" target="_blank" rel="noopener">Ver en Instagram</a>
+      </div>
+    </header>
+
+    <section class="cifras">
+      <div class="cifra"><div class="num">121</div><div class="et">historias geolocalizadas</div></div>
+      <div class="cifra"><div class="num">5</div><div class="et">categorías temáticas</div></div>
+      <div class="cifra"><div class="num">8</div><div class="et">islas por descubrir</div></div>
+    </section>
+
+    <section class="seccion">
+      <h2>Qué es esto</h2>
+      <p>
+        <strong>Historia para Gandules</strong> nace del contenido divulgativo del profesor
+        de Historia <strong>Luis Cabrera</strong>, que en sus vídeos cuenta la historia de
+        Canarias de forma cercana y directa. Este proyecto lleva esas historias a un mapa:
+        en vez de un listado de vídeos, las ves repartidas por la geografía real de las islas.
+      </p>
+      <p>
+        Filtra por lo que te interese —toponimia, acontecimientos, biografías, arquitectura
+        o curiosidades—, acércate a tu zona y descubre qué pasó cerca de ti. Cada historia
+        enlaza con su vídeo original.
+      </p>
+    </section>
+
+    <section class="seccion">
+      <h2>Quién está detrás</h2>
+      <p>
+        <strong>Luis Cabrera Rodríguez</strong> es profesor de Geografía e Historia y
+        divulgador de la historia de Canarias. A través de vídeos breves y amenos en
+        Instagram acerca el pasado del archipiélago a quien nunca se sintió atraído por él,
+        y lleva esa misma divulgación a la radio y la televisión: colabora en
+        <strong>COPE Más Gran Canaria</strong>, <strong>Radio Las Palmas</strong> y
+        <strong>Canarias Radio</strong>, y participa cada mes en el programa
+        «Ponte al Día» de la <strong>Televisión Canaria</strong>.
+      </p>
+      <p>
+        Este mapa es la pata digital de ese proyecto: una forma de explorar todo ese
+        contenido no por orden de publicación, sino por el territorio al que pertenece.
+      </p>
+    </section>
+
+    <footer class="envoltorio">
+      Contenido original de
+      <a href="https://www.instagram.com/historiaparagandules/" target="_blank" rel="noopener">@historiaparagandules</a>
+      (Luis Cabrera). Mapa y desarrollo: Henry.
+    </footer>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,229 @@
+/* ============================================================
+   Historia para Gandules — estilos del mapa
+   Estetica: editorial-cartografica, paleta volcanica atlantica
+   ============================================================ */
+
+/* Variables de color y tipografia: se definen una vez y se reutilizan.
+   Cambiar un color aqui lo cambia en todo el sitio. */
+:root {
+  --crema:    #f5efe6;   /* fondo arena */
+  --arena:    #e7dac6;   /* arena mas oscura, bordes */
+  --tinta:    #1d1a17;   /* negro volcanico, texto */
+  --tinta-2:  #5b524a;   /* texto secundario */
+  --lava:     #c1440e;   /* acento teja */
+  --oceano:   #14746f;   /* acento verde-azulado */
+
+  /* Colores por categoria (sirven de leyenda y de color de marcador) */
+  --cat-toponimia:    #14746f;
+  --cat-acontec:      #bb3e03;
+  --cat-biografias:   #5f0f40;
+  --cat-arquitectura: #ca6702;
+  --cat-curiosidades: #386641;
+
+  --serif: "Fraunces", Georgia, serif;
+  --sans:  "Archivo", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  font-family: var(--sans);
+  color: var(--tinta);
+  background: var(--crema);
+}
+
+/* Layout vertical: cabecera + filtros + mapa que ocupa el resto */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Cabecera ---------- */
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.4rem;
+  background: var(--crema);
+  border-bottom: 2px solid var(--tinta);
+}
+
+.marca h1 {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: 1.6rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.logo-cabecera { height: 44px; width: auto; display: block; margin-bottom: 0.2rem; }
+
+.lema {
+  font-size: 0.82rem;
+  color: var(--tinta-2);
+  margin-top: 0.2rem;
+}
+
+.enlace-ig {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--crema);
+  background: var(--tinta);
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+.enlace-ig:hover { background: var(--lava); }
+
+/* ---------- Filtros / leyenda ---------- */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  background: var(--arena);
+  border-bottom: 1px solid var(--arena);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.8rem;
+  border: 1.5px solid var(--tinta);
+  border-radius: 999px;
+  background: var(--crema);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.15s, transform 0.1s;
+}
+.chip:active { transform: scale(0.96); }
+
+/* Cuando un filtro esta apagado, lo atenuamos */
+.chip.apagado { opacity: 0.35; }
+
+/* El puntito de color de cada categoria */
+.chip .punto {
+  width: 11px; height: 11px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.chip .cuenta { color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+
+/* ---------- Mapa ---------- */
+#mapa {
+  flex: 1;           /* ocupa todo el espacio vertical restante */
+  width: 100%;
+}
+
+/* ---------- Marcadores personalizados (divIcon) ---------- */
+.pin-reel { background: none; border: none; }
+.pin-reel .pin {
+  display: block;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  border: 2.5px solid var(--crema);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+
+/* ---------- Clusters (los circulos con el numero) ---------- */
+.cluster-reel { background: none; }
+.cluster-reel .cluster-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: var(--tinta);
+  color: var(--crema);
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.85rem;
+  border: 2.5px solid var(--crema);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+}
+
+/* ---------- Popups ---------- */
+/* Reescribimos el popup por defecto de Leaflet para que case con la estetica */
+.leaflet-popup-content-wrapper {
+  border-radius: 14px;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid var(--tinta);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+}
+.leaflet-popup-content { margin: 0; width: 250px !important; }
+
+.popup-reel img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+.popup-cuerpo { padding: 0.8rem 0.9rem 0.95rem; }
+
+.popup-badge {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fff;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.popup-cuerpo h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1.2;
+  margin-bottom: 0.4rem;
+}
+
+.popup-desc {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--tinta-2);
+  margin-bottom: 0.7rem;
+}
+
+.popup-stats {
+  display: flex;
+  gap: 0.9rem;
+  font-size: 0.74rem;
+  color: var(--tinta-2);
+  margin-bottom: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.popup-boton {
+  display: block;
+  text-align: center;
+  background: var(--lava);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 0.55rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.popup-boton:hover { background: var(--tinta); }
+
+/* ---------- Movil ---------- */
+@media (max-width: 600px) {
+  .cabecera { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .marca h1 { font-size: 1.35rem; }
+  /* Los filtros pasan a una fila con scroll horizontal para no comerse la pantalla */
+  .filtros { flex-wrap: nowrap; overflow-x: auto; }
+  .chip { white-space: nowrap; }
+}

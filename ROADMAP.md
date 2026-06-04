@@ -72,24 +72,49 @@ Y la fábrica de la Fase 0 hace que añadir los 123 nuevos sea ejecutar un scrip
 
 ## FASE 2 — Blog (migración a Astro)
 
-- [ ] Migrar el sitio a Astro; portar el mapa como "isla" (el JS modular se reaprovecha)
-- [ ] Artículos de historia/geografía canaria + write-ups de proyectos de datos
-- [ ] SEO, RSS, metadatos
+Aquí el sitio deja de ser "mapa + landing" y pasa a ser una plataforma de contenido.
+Es el momento de migrar a **Astro**, porque está hecho para esto.
 
-**Por qué aquí:** Astro está hecho para contenido en Markdown. Antes del blog sería
-complejidad sin retorno. El mapa escrito en Fase 0 se reaprovecha tal cual.
+**Tipos de contenido previstos:**
+- Artículos de historia y geografía canaria (la voz del proyecto, alimentados por Luis o
+  ampliando lo que ya cuenta en los reels).
+- Write-ups técnicos de tus proyectos de datos (cómo se hizo el scraping, el mapa, etc.).
+  Esto convierte la web en escaparate doble: producto + portafolio.
+
+**Cómo se construye:**
+- Cada artículo = un archivo Markdown en una "colección de contenido" de Astro. Escribes
+  en texto plano, Astro genera la página, el índice y los enlaces solo.
+- El mapa de la Fase 0 se incrusta como una "isla" interactiva de Astro: el `mapa.js`
+  modular se reaprovecha casi tal cual, por eso lo escribimos desacoplado.
+- Conexión mapa ↔ blog: un artículo puede enlazar a su punto en el mapa, y un punto del
+  mapa puede enlazar a su artículo. Los dos beben del mismo contenido.
+
+**Extras de esta fase:** SEO real (metadatos, Open Graph), RSS, y dominio propio.
+
+**Por qué aquí y no antes:** Astro solo compensa cuando hay contenido en Markdown que
+gestionar. Meterlo en la Fase 0 sería complejidad sin retorno.
 
 ---
 
 ## FASE 3 — Juegos
 
-- [ ] Geo-adivinanza canaria
-- [ ] Canariordle
-- [ ] Quiz de historia/geografía
-- [ ] Línea del tiempo
+La capa más divertida y la que más engancha en redes. Todos se construyen sobre el mismo
+`reels.json`, así que el coste de datos es bajo — con una excepción importante (ver abajo).
 
-**Por qué al final:** se construyen sobre el mismo `reels.json`. Puro valor añadido una
-vez que los cimientos (datos + mapa + blog) están sólidos.
+- **Geo-adivinanza canaria** — se muestra una historia (título + descripción, sin decir el
+  lugar) y el jugador tiene que pinchar en el mapa dónde cree que pasó. Puntúa según lo
+  cerca que acierte. *Datos: ya los tienes (lat/lon + título). Es el juego más fácil de
+  hacer y el que mejor aprovecha lo construido.*
+- **Quiz de historia/geografía** — preguntas tipo test generadas desde las categorías y los
+  textos de los reels. *Datos: ya los tienes.*
+- **Canariordle** — un Wordle de palabras canarias (topónimos, guanchismos…). *Datos: hay
+  que montar una lista de palabras aparte; no sale del JSON directamente.*
+- **Línea del tiempo** — ordenar acontecimientos por fecha. *Ojo: el `reels.json` tiene la
+  fecha de PUBLICACIÓN del reel, no la fecha histórica del hecho. Este juego necesita un
+  campo nuevo (fecha histórica) que hoy no existe. Es el juego más caro en datos.*
+
+**Por qué al final:** son puro valor añadido. Tienen sentido cuando ya hay cimientos
+(datos + mapa + blog) y una audiencia que llega desde Instagram con ganas de jugar.
 
 ---
 
