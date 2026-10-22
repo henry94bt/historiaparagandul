@@ -19,15 +19,42 @@ const COLOR_POR_DEFECTO = "#5b524a"; // por si en el futuro aparece una categori
 let categoriasActivas = new Set();
 let reels = [];                       // todos los reels cargados del JSON
 let grupoCluster;                     // la capa que agrupa los marcadores
+let islaActiva = "todas";             // isla seleccionada ("todas" = sin filtro)
+let textoBusqueda = "";               // texto del buscador, ya normalizado
+
+// Cajas aproximadas de cada isla [latMin, latMax, lonMin, lonMax]. El JSON no trae
+// la isla, asi que la deducimos de las coordenadas (comprobado con los 121 puntos).
+const ISLAS = {
+  "El Hierro":     [27.62, 27.86, -18.20, -17.85],
+  "La Palma":      [28.40, 28.90, -18.05, -17.70],
+  "La Gomera":     [28.00, 28.25, -17.40, -17.08],
+  "Tenerife":      [28.00, 28.60, -16.95, -16.10],
+  "Gran Canaria":  [27.72, 28.20, -15.85, -15.33],
+  "Fuerteventura": [28.03, 28.80, -14.60, -13.80],
+  "Lanzarote":     [28.80, 29.30, -13.95, -13.30],
+};
+
+function islaDe(reel) {
+  for (const [nombre, [la0, la1, lo0, lo1]] of Object.entries(ISLAS)) {
+    if (reel.lat >= la0 && reel.lat <= la1 && reel.lon >= lo0 && reel.lon <= lo1) return nombre;
+  }
+  return "Otras";
+}
+
+// Quita acentos y mayusculas para que "Teror" encuentre "teror" y "Ténér" encuentre "tener"
+function normalizar(texto) {
+  return (texto || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
 
 // --- 1. Crear el mapa ---
 // L.map('mapa') engancha Leaflet al <div id="mapa">.
 const mapa = L.map("mapa").setView([28.3, -15.6], 8); // centro y zoom inicial
 
 // --- 2. Poner el "fondo" del mapa (las teselas / tiles) ---
-// Usamos CARTO Voyager: un mapa claro y limpio, gratuito, sin clave de API.
-L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-  attribution: '&copy; OpenStreetMap &copy; CARTO',
+// Usamos las teselas estandar de OpenStreetMap: gratuitas y sin clave de API.
+// (CARTO empezo a exigir clave y el fondo salia lleno de "API KEY REQUIRED".)
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   maxZoom: 19,
 }).addTo(mapa);
 
@@ -95,12 +122,25 @@ function crearPopup(reel) {
 function pintar() {
   grupoCluster.clearLayers(); // borramos lo que hubiera
 
-  const visibles = reels.filter((r) => categoriasActivas.has(r.categoria));
+  const visibles = reels.filter((r) =>
+    categoriasActivas.has(r.categoria) &&
+    (islaActiva === "todas" || r.isla === islaActiva) &&
+    (textoBusqueda === "" || r.busqueda.includes(textoBusqueda))
+  );
+
   visibles.forEach((reel) => {
     const marcador = L.marker([reel.lat, reel.lon], { icon: crearIcono(reel.categoria) });
     marcador.bindPopup(crearPopup(reel), { maxWidth: 250 });
     grupoCluster.addLayer(marcador);
   });
+
+  // Contador: dice cuantas historias se ven ahora mismo
+  const contador = document.getElementById("contador");
+  if (contador) {
+    contador.textContent = visibles.length === 0
+      ? "Ninguna historia con estos filtros"
+      : visibles.length + (visibles.length === 1 ? " historia" : " historias");
+  }
 
   // Encuadrar el mapa para que se vean todos los marcadores visibles
   if (visibles.length > 0) {
@@ -145,14 +185,45 @@ function construirFiltros() {
   });
 }
 
+// --- 5b. Selector de isla y buscador ---
+function construirControles() {
+  // Solo ofrecemos las islas que tienen alguna historia, con su numero
+  const cuentas = {};
+  reels.forEach((r) => (cuentas[r.isla] = (cuentas[r.isla] || 0) + 1));
+
+  const selector = document.getElementById("isla");
+  Object.keys(cuentas).sort((a, b) => cuentas[b] - cuentas[a]).forEach((isla) => {
+    const opcion = document.createElement("option");
+    opcion.value = isla;
+    opcion.textContent = `${isla} (${cuentas[isla]})`;
+    selector.appendChild(opcion);
+  });
+  selector.addEventListener("change", () => {
+    islaActiva = selector.value;
+    pintar();
+  });
+
+  const buscador = document.getElementById("buscar");
+  buscador.addEventListener("input", () => {
+    textoBusqueda = normalizar(buscador.value.trim());
+    pintar();
+  });
+}
+
 // --- 6. Arranque: cargar el JSON y poner todo en marcha ---
 // fetch() pide el archivo al servidor. OJO: esto NO funciona abriendo el html
 // con doble clic (file://); hay que servirlo (ver instrucciones). 
 fetch("data/reels.json")
   .then((respuesta) => respuesta.json())
   .then((datos) => {
-    reels = datos;
+    // Añadimos a cada reel su isla y un texto en minusculas sin acentos para buscar
+    reels = datos.map((r) => ({
+      ...r,
+      isla: islaDe(r),
+      busqueda: normalizar(r.titulo + " " + (r.descripcion || "")),
+    }));
     construirFiltros();
+    construirControles();
     pintar();
   })
   .catch((error) => {

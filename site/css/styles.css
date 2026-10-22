@@ -227,3 +227,44 @@ body {
   .filtros { flex-wrap: nowrap; overflow-x: auto; }
   .chip { white-space: nowrap; }
 }
+
+
+/* ---------- Isla, buscador y contador ---------- */
+.barra-extra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  padding: 0.55rem 1rem;
+  background: var(--crema);
+  border-bottom: 1px solid var(--arena);
+}
+.campo { display: flex; align-items: center; gap: 0.45rem; }
+.campo-buscar { flex: 1 1 220px; }
+.etiqueta-campo {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+.barra-extra select,
+.barra-extra input {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--tinta);
+  background: #fff;
+  border: 1.5px solid var(--tinta);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+}
+.barra-extra input { width: 100%; min-width: 0; }
+.barra-extra select:focus-visible,
+.barra-extra input:focus-visible { outline: 2px solid var(--lava); outline-offset: 2px; }
+.contador {
+  margin-left: auto;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--tinta-2);
+  font-variant-numeric: tabular-nums;
+}

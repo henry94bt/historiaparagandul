@@ -29,8 +29,8 @@ let linea = null;               // une ambos puntos al revelar
 
 // --- Crear el mapa (sin marcadores) ---
 const mapa = L.map("mapa-juego").setView([28.6, -15.6], 7);
-L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-  attribution: "&copy; OpenStreetMap &copy; CARTO", maxZoom: 19,
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19,
 }).addTo(mapa);
 
 // --- Utilidades ---

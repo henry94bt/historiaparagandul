@@ -34,6 +34,19 @@
   <!-- Aqui el JS pintara un "chip" por cada categoria (filtro + leyenda) -->
   <nav class="filtros" id="filtros" aria-label="Filtrar por categoría"></nav>
 
+  <!-- Isla, buscador y contador de historias visibles -->
+  <div class="barra-extra">
+    <label class="campo">
+      <span class="etiqueta-campo">Isla</span>
+      <select id="isla"><option value="todas">Todas las islas</option></select>
+    </label>
+    <label class="campo campo-buscar">
+      <span class="etiqueta-campo">Buscar</span>
+      <input id="buscar" type="search" placeholder="Un lugar, un personaje, una palabra…" autocomplete="off">
+    </label>
+    <span id="contador" class="contador" aria-live="polite"></span>
+  </div>
+
   <!-- El contenedor del mapa. Leaflet necesita un div con id. -->
   <div id="mapa"></div>
 
