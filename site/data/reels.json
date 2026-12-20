@@ -18,7 +18,11 @@
       "picodelasnieves",
       "acampada",
       "canarias"
-    ]
+    ],
+    "anio": 1550,
+    "cuando": "s. XVI",
+    "resumen": "La pez no es de peces: era brea de pino para calafatear barcos.",
+    "epoca": "antiguo"
   },
   {
     "id": 1,
@@ -38,7 +42,11 @@
       "losrealejos",
       "guanche",
       "guanches"
-    ]
+    ],
+    "anio": 1496,
+    "cuando": "1496",
+    "resumen": "Guanches abajo, castellanos arriba: así nacieron los dos Realejos.",
+    "epoca": "conquista"
   },
   {
     "id": 2,
@@ -59,7 +67,11 @@
       "puertodelacruz",
       "tenerifenorte",
       "losbeatles"
-    ]
+    ],
+    "anio": 1963,
+    "cuando": "1963",
+    "resumen": "Un grupo inglés de vacaciones en el Puerto de la Cruz… y les dijeron que no.",
+    "epoca": "xx"
   },
   {
     "id": 3,
@@ -80,7 +92,11 @@
       "arona",
       "latejita",
       "elmedano"
-    ]
+    ],
+    "anio": 1519,
+    "cuando": "1519",
+    "resumen": "La primera vuelta al mundo hizo escala en Tenerife.",
+    "epoca": "antiguo"
   },
   {
     "id": 4,
@@ -99,7 +115,11 @@
       "lalaguna",
       "lalagunatenerife",
       "actividadparanormal"
-    ]
+    ],
+    "anio": 1590,
+    "cuando": "finales del s. XVI",
+    "resumen": "Catalina Lercaro, casada a la fuerza, y la leyenda de su casa en La Laguna.",
+    "epoca": "antiguo"
   },
   {
     "id": 5,
@@ -118,7 +138,11 @@
       "laspalmasdegc",
       "laspalmasgc",
       "lpgc"
-    ]
+    ],
+    "anio": 1973,
+    "cuando": "1973",
+    "resumen": "Antes de la fuente luminosa ahí había playa y mar.",
+    "epoca": "xx"
   },
   {
     "id": 6,
@@ -137,7 +161,11 @@
       "güimar",
       "guimar",
       "patrimoniocanario"
-    ]
+    ],
+    "anio": 1810,
+    "cuando": "h. 1810",
+    "resumen": "Una casona del s. XVI en Güímar y el vecino ilustrado que la habitó.",
+    "epoca": "xix"
   },
   {
     "id": 7,
@@ -158,7 +186,11 @@
       "sanantonioabad",
       "historiadecanarias",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1492,
+    "cuando": "1478–1492",
+    "resumen": "La ermita más antigua de la capital, nacida junto al campamento castellano.",
+    "epoca": "conquista"
   },
   {
     "id": 8,
@@ -178,7 +210,11 @@
       "arucas",
       "lascanteras",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1965,
+    "cuando": "años 60",
+    "resumen": "La casa de la Peña de la Gaviota, colgada sobre el mar hasta los 80.",
+    "epoca": "xx"
   },
   {
     "id": 9,
@@ -198,7 +234,11 @@
       "historiadecanarias",
       "historiadeespaña",
       "canarios"
-    ]
+    ],
+    "anio": 1797,
+    "cuando": "1797",
+    "resumen": "Nelson atacó Santa Cruz de Tenerife y salió sin brazo.",
+    "epoca": "antiguo"
   },
   {
     "id": 10,
@@ -219,7 +259,11 @@
       "vegueta",
       "historiadecanarias",
       "picodelasnieves"
-    ]
+    ],
+    "anio": 1694,
+    "cuando": "1694",
+    "resumen": "Detrás de la catedral se guardaba nieve de la cumbre.",
+    "epoca": "antiguo"
   },
   {
     "id": 11,
@@ -240,7 +284,11 @@
       "costaadeje",
       "arona",
       "tenerifesur"
-    ]
+    ],
+    "anio": 1963,
+    "cuando": "1963",
+    "resumen": "Se vino abajo el convento de Granadilla en pleno acto oficial.",
+    "epoca": "xx"
   },
   {
     "id": 12,
@@ -260,7 +308,11 @@
       "laspalmasdegc",
       "historiadecanarias",
       "laminilla"
-    ]
+    ],
+    "anio": 1898,
+    "cuando": "1898",
+    "resumen": "Tras perder Cuba, se artillaron las lomas: el búnker de La Minilla.",
+    "epoca": "xix"
   },
   {
     "id": 13,
@@ -279,7 +331,11 @@
       "laspalmas",
       "ingenio",
       "agüimes"
-    ]
+    ],
+    "anio": 1908,
+    "cuando": "1908",
+    "resumen": "La iglesia de Ingenio, levantada sobre una ermita del s. XVI.",
+    "epoca": "xx"
   },
   {
     "id": 14,
@@ -299,7 +355,11 @@
       "playadelascanteras",
       "lacicer",
       "cicer"
-    ]
+    ],
+    "anio": 1950,
+    "cuando": "s. XX",
+    "resumen": "La Cicer se llama así por una fábrica de luz, no por un capricho.",
+    "epoca": "xx"
   },
   {
     "id": 15,
@@ -319,7 +379,11 @@
       "canaria",
       "historiadecanarias",
       "vegueta"
-    ]
+    ],
+    "anio": 1860,
+    "cuando": "s. XIX",
+    "resumen": "Músico, periodista e historiador: Millares Torres hizo de todo.",
+    "epoca": "xix"
   },
   {
     "id": 16,
@@ -339,7 +403,11 @@
       "productolocal",
       "mercadodevegueta",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1856,
+    "cuando": "1856",
+    "resumen": "El Mercado de Vegueta nació para quitar la venta ambulante.",
+    "epoca": "xix"
   },
   {
     "id": 17,
@@ -360,7 +428,11 @@
       "arquitecturagotica",
       "portico",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1520,
+    "cuando": "s. XVI",
+    "resumen": "Una de las casas más antiguas de Las Palmas, en la calle de los balcones.",
+    "epoca": "antiguo"
   },
   {
     "id": 18,
@@ -380,7 +452,11 @@
       "santacruz",
       "santacruzdetenerife",
       "historiadecanarias"
-    ]
+    ],
+    "anio": -700,
+    "cuando": "Antigüedad",
+    "resumen": "Lo de «Islas Afortunadas» viene de la mitología griega.",
+    "epoca": "antes"
   },
   {
     "id": 19,
@@ -401,7 +477,11 @@
       "laspalmasgc",
       "historiadecanarias",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1887,
+    "cuando": "1887–1888",
+    "resumen": "Olivia Stone recorrió las islas y lo contó en un libro.",
+    "epoca": "xix"
   },
   {
     "id": 20,
@@ -419,7 +499,11 @@
       "islascanarias",
       "laspalmas",
       "teguise"
-    ]
+    ],
+    "anio": 1618,
+    "cuando": "1618",
+    "resumen": "Piratas de Argel arrasaron Teguise y se llevaron cientos de esclavos.",
+    "epoca": "antiguo"
   },
   {
     "id": 21,
@@ -438,7 +522,11 @@
       "laspalmasdegc",
       "lpgc",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1975,
+    "cuando": "1975",
+    "resumen": "El Parque Romano está donde antes rompía el mar.",
+    "epoca": "xx"
   },
   {
     "id": 22,
@@ -455,7 +543,11 @@
     "hashtags": [
       "historiadecanarias",
       "culturacanaria"
-    ]
+    ],
+    "anio": 1517,
+    "cuando": "1517",
+    "resumen": "17 km de acequia para regar el norte de Gran Canaria.",
+    "epoca": "antiguo"
   },
   {
     "id": 23,
@@ -476,7 +568,11 @@
       "vegueta",
       "historiadecanarias",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1480,
+    "cuando": "1480",
+    "resumen": "Al gobernador Pedro de Algaba le cortaron la cabeza en Vegueta.",
+    "epoca": "conquista"
   },
   {
     "id": 24,
@@ -496,7 +592,11 @@
       "historiadecanarias",
       "historiaparagandules",
       "culturacanaria"
-    ]
+    ],
+    "anio": 1977,
+    "cuando": "Transición",
+    "resumen": "Manuel Perdomo Cerpa, alcalde de Firgas en la dictadura y en la Transición.",
+    "epoca": "hoy"
   },
   {
     "id": 25,
@@ -517,7 +617,11 @@
       "canaria",
       "historiadecanarias",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1778,
+    "cuando": "finales del s. XVIII",
+    "resumen": "La iglesia de Santiago en Gáldar, junto al antiguo palacio de los guanartemes.",
+    "epoca": "antiguo"
   },
   {
     "id": 26,
@@ -538,7 +642,11 @@
       "timanfaya",
       "historiadecanarias",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1824,
+    "cuando": "1824",
+    "resumen": "La última erupción de Lanzarote, entre Tiagua y Tao.",
+    "epoca": "xix"
   },
   {
     "id": 27,
@@ -559,7 +667,11 @@
       "tomasmorales",
       "historiadecanarias",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1910,
+    "cuando": "1884–1921",
+    "resumen": "Tomás Morales, de Moya, médico y poeta modernista.",
+    "epoca": "xx"
   },
   {
     "id": 28,
@@ -579,7 +691,11 @@
       "santacruzdelapalma",
       "volcanes",
       "tragedia"
-    ]
+    ],
+    "anio": 2021,
+    "cuando": "2021",
+    "resumen": "La erupción de La Palma, contada tres años después.",
+    "epoca": "hoy"
   },
   {
     "id": 29,
@@ -600,7 +716,11 @@
       "santaluciadetirajana",
       "agüimes",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1645,
+    "cuando": "1645",
+    "resumen": "El pozo que dio nombre a Pozo Izquierdo, tierra de windsurf.",
+    "epoca": "antiguo"
   },
   {
     "id": 30,
@@ -618,7 +738,11 @@
       "lalaguna",
       "santacruzdetenerife",
       "sancristobaldelalaguna"
-    ]
+    ],
+    "anio": 1921,
+    "cuando": "1921",
+    "resumen": "Por qué los artilleros acompañan al Cristo de La Laguna.",
+    "epoca": "xx"
   },
   {
     "id": 31,
@@ -639,7 +763,11 @@
       "elcharco",
       "historiaparagandules",
       "tradiciones"
-    ]
+    ],
+    "anio": 1300,
+    "cuando": "antes de 1478",
+    "resumen": "La Fiesta del Charco recuerda cómo pescaban los antiguos canarios.",
+    "epoca": "antes"
   },
   {
     "id": 32,
@@ -658,7 +786,11 @@
       "teror",
       "elpino",
       "historiaparagandules"
-    ]
+    ],
+    "anio": 1481,
+    "cuando": "s. XV",
+    "resumen": "El origen de la peregrinación a Teror por el Pino.",
+    "epoca": "conquista"
   },
   {
     "id": 33,
@@ -677,7 +809,11 @@
       "firgas",
       "historiaparagandules",
       "canaria"
-    ]
+    ],
+    "anio": 1872,
+    "cuando": "1872",
+    "resumen": "La Casa de la Cultura de Firgas, una joya del s. XIX.",
+    "epoca": "xix"
   },
   {
     "id": 34,
@@ -696,7 +832,11 @@
       "tenerife",
       "lanzarote",
       "fuerteventura"
-    ]
+    ],
+    "anio": 1750,
+    "cuando": "s. XVIII",
+    "resumen": "Lanzarote y Fuerteventura, el granero de Canarias.",
+    "epoca": "antiguo"
   },
   {
     "id": 35,
@@ -710,7 +850,11 @@
     "fecha": "2024-08-31",
     "likes": 1029,
     "visualizaciones": 7825,
-    "hashtags": []
+    "hashtags": [],
+    "anio": 1790,
+    "cuando": "1756–1815",
+    "resumen": "Luján Pérez, el imaginero de Guía que llena nuestras iglesias.",
+    "epoca": "antiguo"
   },
   {
     "id": 36,
@@ -724,7 +868,11 @@
     "fecha": "2024-08-30",
     "likes": 1006,
     "visualizaciones": 7405,
-    "hashtags": []
+    "hashtags": [],
+    "anio": 1400,
+    "cuando": "antes de 1478",
+    "resumen": "¿Tamarán? Pues los expertos dicen que no era el nombre aborigen.",
+    "epoca": "antes"
   },
   {
     "id": 37,
@@ -744,7 +892,11 @@
       "teguise",
       "lanzarote_canarias",
       "canaria"
-    ]
+    ],
+    "anio": 1852,
+    "cuando": "1852",
+    "resumen": "Cómo Arrecife le quitó la capitalidad a Teguise.",
+    "epoca": "xix"
   },
   {
     "id": 38,
@@ -765,7 +917,11 @@
       "pescadores",
       "marineros",
       "canaria"
-    ]
+    ],
+    "anio": 1995,
+    "cuando": "1995",
+    "resumen": "La Vará del Pescao de Arinaga: fiesta joven, tradición vieja.",
+    "epoca": "hoy"
   },
   {
     "id": 39,
@@ -786,7 +942,11 @@
       "lascanteras",
       "playadelascanteras",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1880,
+    "cuando": "h. 1880",
+    "resumen": "Una explosión en Las Canteras cambió el paisaje de la playa.",
+    "epoca": "xix"
   },
   {
     "id": 40,
@@ -806,7 +966,11 @@
       "udlaspalmas",
       "launiónhacelaspalmas",
       "lpgc"
-    ]
+    ],
+    "anio": 1890,
+    "cuando": "finales del s. XIX",
+    "resumen": "El fútbol llegó a Canarias en barco y con acento inglés.",
+    "epoca": "xix"
   },
   {
     "id": 41,
@@ -827,7 +991,11 @@
       "laspalmasgc",
       "laspalmasgrancanaria",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1950,
+    "cuando": "s. XX",
+    "resumen": "Las Rehoyas: un nombre que viene del fondo del barranco.",
+    "epoca": "xx"
   },
   {
     "id": 42,
@@ -848,7 +1016,11 @@
       "culturageneral",
       "canaria",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1910,
+    "cuando": "s. XX",
+    "resumen": "Ángel Guerra, el lanzaroteño que se puso nombre de novela de Galdós.",
+    "epoca": "xx"
   },
   {
     "id": 43,
@@ -869,7 +1041,11 @@
       "vinoblanco",
       "vinocanario",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1600,
+    "cuando": "s. XVI–XVII",
+    "resumen": "El vino canario salía hasta en Shakespeare.",
+    "epoca": "antiguo"
   },
   {
     "id": 44,
@@ -890,7 +1066,11 @@
       "puertos",
       "historianaval",
       "navios"
-    ]
+    ],
+    "anio": 1890,
+    "cuando": "finales del s. XIX",
+    "resumen": "Los Miller y el Puerto de la Luz con acento británico.",
+    "epoca": "xix"
   },
   {
     "id": 45,
@@ -911,7 +1091,11 @@
       "vegueta",
       "triana",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1492,
+    "cuando": "s. XV",
+    "resumen": "La Casa de Colón y su pórtico verde en Vegueta.",
+    "epoca": "conquista"
   },
   {
     "id": 46,
@@ -932,7 +1116,11 @@
       "canario",
       "canaria",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1402,
+    "cuando": "1402",
+    "resumen": "El Rubicón, primer asentamiento europeo en Canarias.",
+    "epoca": "conquista"
   },
   {
     "id": 47,
@@ -953,7 +1141,11 @@
       "agüimes",
       "vecindario",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1718,
+    "cuando": "1718",
+    "resumen": "Los vecinos de Agüimes se plantaron por sus tierras.",
+    "epoca": "antiguo"
   },
   {
     "id": 48,
@@ -974,7 +1166,11 @@
       "canaria",
       "historiamoderna",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1599,
+    "cuando": "1595–1599",
+    "resumen": "Las fortificaciones que defendían Las Palmas de Drake y los holandeses.",
+    "epoca": "antiguo"
   },
   {
     "id": 49,
@@ -995,7 +1191,11 @@
       "folklore",
       "historiadecanarias",
       "galdar"
-    ]
+    ],
+    "anio": 1950,
+    "cuando": "s. XX",
+    "resumen": "Néstor Álamo, cronista y autor de «Andrés, repásate el motor».",
+    "epoca": "xx"
   },
   {
     "id": 50,
@@ -1016,7 +1216,11 @@
       "corsario",
       "canario",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1569,
+    "cuando": "1569",
+    "resumen": "El corsario Calafat saqueó Lanzarote.",
+    "epoca": "antiguo"
   },
   {
     "id": 51,
@@ -1037,7 +1241,11 @@
       "agüimes",
       "carnavallpgc",
       "carnavalsc"
-    ]
+    ],
+    "anio": 1950,
+    "cuando": "franquismo",
+    "resumen": "Los carnavales prohibidos que se celebraban igual.",
+    "epoca": "xx"
   },
   {
     "id": 52,
@@ -1058,7 +1266,11 @@
       "guía",
       "culturacanaria",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1813,
+    "cuando": "1813",
+    "resumen": "Un cura de Guía presidió las Cortes de Cádiz.",
+    "epoca": "xix"
   },
   {
     "id": 53,
@@ -1079,7 +1291,11 @@
       "canaria",
       "culturacanaria",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1890,
+    "cuando": "finales del s. XIX",
+    "resumen": "Escaleritas: el barrio con nombre que dejaron los ingleses.",
+    "epoca": "xix"
   },
   {
     "id": 54,
@@ -1100,7 +1316,11 @@
       "canaria",
       "culturacanaria",
       "escritoras"
-    ]
+    ],
+    "anio": 1915,
+    "cuando": "s. XX",
+    "resumen": "Ignacia de Lara, poeta modernista olvidada.",
+    "epoca": "xx"
   },
   {
     "id": 55,
@@ -1121,7 +1341,11 @@
       "canaria",
       "museocanario",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1879,
+    "cuando": "s. XIX",
+    "resumen": "Gregorio Chil, el médico de Telde que fundó El Museo Canario.",
+    "epoca": "xix"
   },
   {
     "id": 56,
@@ -1142,7 +1366,11 @@
       "dunasmaspalomas",
       "canario",
       "canaria"
-    ]
+    ],
+    "anio": 1755,
+    "cuando": "1755",
+    "resumen": "El tsunami del terremoto de Lisboa llegó a Maspalomas.",
+    "epoca": "antiguo"
   },
   {
     "id": 57,
@@ -1163,7 +1391,11 @@
       "canario",
       "canaria",
       "historiadeespaña"
-    ]
+    ],
+    "anio": 1921,
+    "cuando": "1921",
+    "resumen": "Wenceslao Perdomo, médico grancanario en la guerra del Rif.",
+    "epoca": "xx"
   },
   {
     "id": 58,
@@ -1184,7 +1416,11 @@
       "agüimes",
       "ingenio",
       "culturacanaria"
-    ]
+    ],
+    "anio": 1970,
+    "cuando": "s. XX",
+    "resumen": "Francisco Tarajano, poeta de Agüimes con media vida en Venezuela.",
+    "epoca": "xx"
   },
   {
     "id": 59,
@@ -1205,7 +1441,11 @@
       "agüimes",
       "ingenio",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1500,
+    "cuando": "s. XVI",
+    "resumen": "Ingenio se llama así por los ingenios de azúcar.",
+    "epoca": "antiguo"
   },
   {
     "id": 60,
@@ -1226,7 +1466,11 @@
       "guia",
       "galdar",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1530,
+    "cuando": "s. XVI",
+    "resumen": "La casa del primer alcalde de Guía tras separarse de Gáldar.",
+    "epoca": "antiguo"
   },
   {
     "id": 61,
@@ -1247,7 +1491,11 @@
       "laisleta",
       "isleta",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1900,
+    "cuando": "s. XX",
+    "resumen": "El Sebadal: de sebas en la orilla, no de cebada.",
+    "epoca": "xx"
   },
   {
     "id": 62,
@@ -1268,7 +1516,11 @@
       "canaria",
       "laspalmas",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1478,
+    "cuando": "1478",
+    "resumen": "La fundación de Las Palmas, 546 cumpleaños después.",
+    "epoca": "conquista"
   },
   {
     "id": 63,
@@ -1289,7 +1541,11 @@
       "elhierro",
       "historiadecanarias",
       "expedición"
-    ]
+    ],
+    "anio": 1724,
+    "cuando": "1724",
+    "resumen": "Antes que Humboldt, un fraile científico ya vino a Tenerife.",
+    "epoca": "antiguo"
   },
   {
     "id": 64,
@@ -1310,7 +1566,11 @@
       "culturacanaria",
       "tragedia",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1918,
+    "cuando": "1918",
+    "resumen": "El incendio del Teatro Pérez Galdós y cómo renació.",
+    "epoca": "xx"
   },
   {
     "id": 65,
@@ -1331,7 +1591,11 @@
       "guerradelrif",
       "historiacanaria",
       "laspalmasdegrancanaria"
-    ]
+    ],
+    "anio": 1912,
+    "cuando": "s. XX",
+    "resumen": "Artilleros canarios en el protectorado de Marruecos.",
+    "epoca": "xx"
   },
   {
     "id": 66,
@@ -1352,7 +1616,11 @@
       "agüimes",
       "ingenio",
       "historiadecanarias"
-    ]
+    ],
+    "anio": -1000,
+    "cuando": "desde siempre",
+    "resumen": "Lagarteros de Agüimes, por los lagartos gigantes.",
+    "epoca": "antes"
   },
   {
     "id": 67,
@@ -1373,7 +1641,11 @@
       "trenes",
       "ferrocarril",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1974,
+    "cuando": "1974",
+    "resumen": "Un tren de prueba cruzó la avenida marítima.",
+    "epoca": "xx"
   },
   {
     "id": 68,
@@ -1394,7 +1666,11 @@
       "archipielago",
       "archipielagocanario",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1577,
+    "cuando": "1577",
+    "resumen": "Las Salvajes y los pescadores canarios que faenaban allí.",
+    "epoca": "antiguo"
   },
   {
     "id": 69,
@@ -1415,7 +1691,11 @@
       "agüimes",
       "camello",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1820,
+    "cuando": "s. XIX",
+    "resumen": "Los camellos también araban y cargaban en Gran Canaria.",
+    "epoca": "xix"
   },
   {
     "id": 70,
@@ -1436,7 +1716,11 @@
       "agriculturafamiliar",
       "ganaderia",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1900,
+    "cuando": "s. XX",
+    "resumen": "Los cochineros de Ingenio iban por la isla vendiendo cochinos.",
+    "epoca": "xx"
   },
   {
     "id": 71,
@@ -1457,7 +1741,11 @@
       "volcán",
       "rtvc",
       "pontealdía"
-    ]
+    ],
+    "anio": -3000,
+    "cuando": "hace 5000 años",
+    "resumen": "Cómo se hizo la Caldera de Bandama… y por qué se llama así.",
+    "epoca": "antes"
   },
   {
     "id": 72,
@@ -1478,7 +1766,11 @@
       "canaria",
       "historiadecanarias",
       "culturacanaria"
-    ]
+    ],
+    "anio": 1400,
+    "cuando": "antes de 1478",
+    "resumen": "Tamaraceite: de Atamarazaight y sus palmeras.",
+    "epoca": "antes"
   },
   {
     "id": 73,
@@ -1499,7 +1791,11 @@
       "sigloxix",
       "fuente",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1900,
+    "cuando": "s. XIX–XX",
+    "resumen": "La fuente cubierta de la Plaza del Espíritu Santo.",
+    "epoca": "xx"
   },
   {
     "id": 74,
@@ -1520,7 +1816,11 @@
       "laspalmasgc",
       "laspalmasgrancanaria",
       "lpgc"
-    ]
+    ],
+    "anio": 1939,
+    "cuando": "1939",
+    "resumen": "Cuando Las Palmas pasó a ser «de Gran Canaria».",
+    "epoca": "xx"
   },
   {
     "id": 75,
@@ -1541,7 +1841,11 @@
       "santaluciadetirajana",
       "historiadecanarias",
       "islascanariasoficial"
-    ]
+    ],
+    "anio": 1491,
+    "cuando": "1491",
+    "resumen": "Agüimes, villa fundada por los Reyes Católicos.",
+    "epoca": "conquista"
   },
   {
     "id": 76,
@@ -1562,7 +1866,11 @@
       "alisios",
       "grancanaria",
       "laurisilva"
-    ]
+    ],
+    "anio": -1000,
+    "cuando": "desde siempre",
+    "resumen": "Por qué el norte está verde y el sur seco: culpa del alisio.",
+    "epoca": "antes"
   },
   {
     "id": 77,
@@ -1583,7 +1891,11 @@
       "estatua",
       "artecanario",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1986,
+    "cuando": "1986",
+    "resumen": "El Atlante de Las Canteras mira al mar desde el Auditorio.",
+    "epoca": "hoy"
   },
   {
     "id": 78,
@@ -1604,7 +1916,11 @@
       "historiamundial",
       "armadaespañola",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1599,
+    "cuando": "1599",
+    "resumen": "Por qué atacaron los holandeses Las Palmas.",
+    "epoca": "antiguo"
   },
   {
     "id": 79,
@@ -1625,7 +1941,11 @@
       "surfcanarias",
       "historiacanaria",
       "fabricas"
-    ]
+    ],
+    "anio": 1979,
+    "cuando": "1979",
+    "resumen": "El Lloret, las fábricas de conservas y la tragedia de los Ojeda.",
+    "epoca": "hoy"
   },
   {
     "id": 80,
@@ -1646,7 +1966,11 @@
       "geografia",
       "vulcanologia",
       "volcanes"
-    ]
+    ],
+    "anio": -20000000,
+    "cuando": "hace millones de años",
+    "resumen": "Cómo nacieron las islas: una grieta en el Atlántico.",
+    "epoca": "antes"
   },
   {
     "id": 81,
@@ -1667,7 +1991,11 @@
       "arquitecturacolonial",
       "laspalmasdegc",
       "historiadecanarias"
-    ]
+    ],
+    "anio": 1520,
+    "cuando": "s. XVI",
+    "resumen": "La Casa Westerling, hoy Colegio de Abogados.",
+    "epoca": "antiguo"
   },
   {
     "id": 82,
@@ -1688,7 +2016,11 @@
       "edadmoderna",
       "grancanaria",
       "lpgc"
-    ]
+    ],
+    "anio": 1510,
+    "cuando": "s. XVI",
+    "resumen": "Antes de Santa Rita, en ese solar hubo una mancebía.",
+    "epoca": "antiguo"
   },
   {
     "id": 83,
@@ -1709,7 +2041,11 @@
       "agricola",
       "firgas",
       "canarios"
-    ]
+    ],
+    "anio": 1912,
+    "cuando": "1912",
+    "resumen": "La Heredad de Aguas de Arucas y Firgas, desde el s. XVI repartiendo agua.",
+    "epoca": "xx"
   },
   {
     "id": 84,
@@ -1730,7 +2066,11 @@
       "delincuente",
       "muerte",
       "penademuerte"
-    ]
+    ],
+    "anio": 1876,
+    "cuando": "1876",
+    "resumen": "La última ejecución en la horca de Las Palmas.",
+    "epoca": "xix"
   },
   {
     "id": 85,
@@ -1751,7 +2091,11 @@
       "virgenmaria",
       "videoscristianos",
       "católicos"
-    ]
+    ],
+    "anio": 1481,
+    "cuando": "s. XV",
+    "resumen": "La Virgen que apareció en un pino de Teror.",
+    "epoca": "conquista"
   },
   {
     "id": 86,
@@ -1772,7 +2116,11 @@
       "arquitectura",
       "canarios",
       "vegueta"
-    ]
+    ],
+    "anio": 1901,
+    "cuando": "1901",
+    "resumen": "El modernismo de Laureano Arroyo en Las Palmas.",
+    "epoca": "xx"
   },
   {
     "id": 87,
@@ -1793,7 +2141,11 @@
       "cristobalcolon",
       "canario",
       "genoveses"
-    ]
+    ],
+    "anio": 1492,
+    "cuando": "1492",
+    "resumen": "Colón pasó por Gran Canaria a arreglar La Pinta.",
+    "epoca": "conquista"
   },
   {
     "id": 88,
@@ -1814,7 +2166,11 @@
       "agricultura",
       "arquitectura",
       "grancanaria"
-    ]
+    ],
+    "anio": 1890,
+    "cuando": "finales del s. XIX",
+    "resumen": "El acueducto de San Francisco en Telde.",
+    "epoca": "xix"
   },
   {
     "id": 89,
@@ -1835,7 +2191,11 @@
       "monarquia",
       "canario",
       "grancanaria"
-    ]
+    ],
+    "anio": 1820,
+    "cuando": "1820–1823",
+    "resumen": "Una estatua de la libertad en la Plaza de Santa Ana.",
+    "epoca": "xix"
   },
   {
     "id": 90,
@@ -1856,7 +2216,11 @@
       "guerramundial",
       "canarios",
       "misterio"
-    ]
+    ],
+    "anio": 1941,
+    "cuando": "1939–1945",
+    "resumen": "Submarinos alemanes en aguas canarias: lo que es verdad.",
+    "epoca": "xx"
   },
   {
     "id": 91,
@@ -1878,7 +2242,11 @@
       "canario",
       "borbon",
       "grancanaria"
-    ]
+    ],
+    "anio": 1832,
+    "cuando": "1832",
+    "resumen": "Las farolas fernandinas vinieron de Londres.",
+    "epoca": "xix"
   },
   {
     "id": 92,
@@ -1899,7 +2267,11 @@
       "religion",
       "arquitectura",
       "grancanaria"
-    ]
+    ],
+    "anio": 1520,
+    "cuando": "s. XVI",
+    "resumen": "La Casa del Deán y qué demonios es un deán.",
+    "epoca": "antiguo"
   },
   {
     "id": 93,
@@ -1920,7 +2292,11 @@
       "delito",
       "canarios",
       "misterio"
-    ]
+    ],
+    "anio": 1975,
+    "cuando": "1975",
+    "resumen": "Robaron las joyas de la Virgen del Pino.",
+    "epoca": "xx"
   },
   {
     "id": 94,
@@ -1941,7 +2317,11 @@
       "musical",
       "canario",
       "grancanaria"
-    ]
+    ],
+    "anio": 2011,
+    "cuando": "2011",
+    "resumen": "El Teatro Guiniguada, que empezó siendo cine.",
+    "epoca": "hoy"
   },
   {
     "id": 95,
@@ -1962,7 +2342,11 @@
       "obispado",
       "arquitectura",
       "grancanaria"
-    ]
+    ],
+    "anio": 1650,
+    "cuando": "s. XVII",
+    "resumen": "Tipos de balcón canario, para que no se nos pierdan.",
+    "epoca": "antiguo"
   },
   {
     "id": 96,
@@ -1983,7 +2367,11 @@
       "guanche",
       "canarios",
       "grancanaria"
-    ]
+    ],
+    "anio": 1481,
+    "cuando": "1481",
+    "resumen": "Doramas, el guerrero que plantó cara a los castellanos.",
+    "epoca": "conquista"
   },
   {
     "id": 97,
@@ -2004,7 +2392,11 @@
       "peliculas",
       "lamadre",
       "grancanaria"
-    ]
+    ],
+    "anio": 2021,
+    "cuando": "2021",
+    "resumen": "Jennifer López rodando en Vegueta.",
+    "epoca": "hoy"
   },
   {
     "id": 98,
@@ -2025,7 +2417,11 @@
       "enfermedades",
       "colera",
       "grancanaria"
-    ]
+    ],
+    "anio": 1851,
+    "cuando": "1851",
+    "resumen": "El cólera de 1851 se llevó a uno de cada diez grancanarios.",
+    "epoca": "xix"
   },
   {
     "id": 99,
@@ -2045,7 +2441,11 @@
       "historiaparagandules",
       "canaria",
       "laspalmas"
-    ]
+    ],
+    "anio": 1883,
+    "cuando": "1883",
+    "resumen": "El Puerto de la Luz, el motor económico de Gran Canaria.",
+    "epoca": "xix"
   },
   {
     "id": 100,
@@ -2066,7 +2466,11 @@
       "corsarios",
       "piratas",
       "pirata"
-    ]
+    ],
+    "anio": 1595,
+    "cuando": "s. XVI",
+    "resumen": "Drake y otros corsarios que querían Las Palmas.",
+    "epoca": "antiguo"
   },
   {
     "id": 101,
@@ -2087,7 +2491,11 @@
       "catedrales",
       "elpino",
       "catolicismo"
-    ]
+    ],
+    "anio": 1500,
+    "cuando": "s. XVI",
+    "resumen": "Cómo era la antigua Catedral de Santa Ana.",
+    "epoca": "antiguo"
   },
   {
     "id": 102,
@@ -2107,7 +2515,11 @@
       "tragedia",
       "historianaval",
       "transatlantico"
-    ]
+    ],
+    "anio": 1888,
+    "cuando": "1888",
+    "resumen": "El naufragio del Sud America frente a Las Palmas.",
+    "epoca": "xix"
   },
   {
     "id": 103,
@@ -2127,7 +2539,11 @@
       "grancanaria",
       "patrimoniocanario",
       "lascanteras"
-    ]
+    ],
+    "anio": 1510,
+    "cuando": "s. XVI",
+    "resumen": "La Casa Santa Gadea, de los primeros vecinos de Las Palmas.",
+    "epoca": "antiguo"
   },
   {
     "id": 104,
@@ -2147,7 +2563,11 @@
       "telde",
       "grancanaria",
       "puertodelaluz"
-    ]
+    ],
+    "anio": 1880,
+    "cuando": "s. XIX",
+    "resumen": "Los hermanos León y Castillo: uno ingeniero, otro político.",
+    "epoca": "xix"
   },
   {
     "id": 105,
@@ -2167,7 +2587,11 @@
       "judaismo",
       "judio",
       "judios"
-    ]
+    ],
+    "anio": 1492,
+    "cuando": "finales del s. XV",
+    "resumen": "Una familia judía conversa escondida en Las Palmas.",
+    "epoca": "conquista"
   },
   {
     "id": 106,
@@ -2187,7 +2611,11 @@
       "drago",
       "floracanaria",
       "naturalezacanaria"
-    ]
+    ],
+    "anio": -100,
+    "cuando": "Antigüedad",
+    "resumen": "La sangre de drago ya se vendía en la antigua Roma.",
+    "epoca": "antes"
   },
   {
     "id": 107,
@@ -2207,7 +2635,11 @@
       "teror",
       "virgendelpino",
       "elpino"
-    ]
+    ],
+    "anio": 1481,
+    "cuando": "s. XV",
+    "resumen": "La Virgen del Pino y sus misterios.",
+    "epoca": "conquista"
   },
   {
     "id": 108,
@@ -2227,7 +2659,11 @@
       "udlp",
       "udlaspalmas",
       "launiónhacelaspalmas"
-    ]
+    ],
+    "anio": 1950,
+    "cuando": "s. XX",
+    "resumen": "Donde hoy hay loma, se veía el fútbol gratis desde las dunas.",
+    "epoca": "xx"
   },
   {
     "id": 109,
@@ -2250,7 +2686,11 @@
       "simónbolívar",
       "venezolanosenelmundo",
       "venezolanos"
-    ]
+    ],
+    "anio": 1802,
+    "cuando": "1802",
+    "resumen": "Teresa del Toro, mujer de Bolívar, tenía un bisabuelo de Teror.",
+    "epoca": "xix"
   },
   {
     "id": 110,
@@ -2270,7 +2710,11 @@
       "arucas",
       "arehucas",
       "catedrales"
-    ]
+    ],
+    "anio": 1909,
+    "cuando": "1909",
+    "resumen": "La «catedral» de Arucas no es catedral.",
+    "epoca": "xx"
   },
   {
     "id": 111,
@@ -2290,7 +2734,11 @@
       "laspalmas",
       "historiadecanarias",
       "grancanaria"
-    ]
+    ],
+    "anio": 1478,
+    "cuando": "1478",
+    "resumen": "Las Palmas nació como campamento de Juan Rejón.",
+    "epoca": "conquista"
   },
   {
     "id": 112,
@@ -2327,7 +2775,11 @@
       "parquedoramas",
       "santacatalina",
       "hotelsantacatalina"
-    ]
+    ],
+    "anio": 1950,
+    "cuando": "s. XX",
+    "resumen": "Hubo un zoo con un mono fumador donde hoy está el Parque Doramas.",
+    "epoca": "xx"
   },
   {
     "id": 113,
@@ -2369,7 +2821,11 @@
       "vegueta",
       "galdar",
       "agaldar"
-    ]
+    ],
+    "anio": 1483,
+    "cuando": "1483",
+    "resumen": "Fernando Guanarteme: ¿traidor o estratega?",
+    "epoca": "conquista"
   },
   {
     "id": 114,
@@ -2404,7 +2860,11 @@
       "escritora",
       "hotelmetropole",
       "metropole"
-    ]
+    ],
+    "anio": 1927,
+    "cuando": "1927",
+    "resumen": "Agatha Christie de vacaciones en Las Palmas.",
+    "epoca": "xx"
   },
   {
     "id": 115,
@@ -2437,7 +2897,11 @@
       "triana",
       "circo",
       "vegueta"
-    ]
+    ],
+    "anio": 1966,
+    "cuando": "1966",
+    "resumen": "Una leona escapada del circo paseando por San Telmo.",
+    "epoca": "xx"
   },
   {
     "id": 116,
@@ -2470,7 +2934,11 @@
       "toro",
       "rejoneo",
       "vegueta"
-    ]
+    ],
+    "anio": 1707,
+    "cuando": "1707",
+    "resumen": "Toros en el centro de Las Palmas en el s. XVIII.",
+    "epoca": "antiguo"
   },
   {
     "id": 117,
@@ -2504,7 +2972,11 @@
       "geografia",
       "geografía",
       "islascanariasoficial"
-    ]
+    ],
+    "anio": 1351,
+    "cuando": "1351",
+    "resumen": "El Obispado de Telde, la capital que nunca tuvo sede.",
+    "epoca": "antes"
   },
   {
     "id": 118,
@@ -2536,7 +3008,11 @@
       "bandama",
       "calderadebandama",
       "santabrigida"
-    ]
+    ],
+    "anio": 1599,
+    "cuando": "1599",
+    "resumen": "74 barcos y 8000 soldados holandeses contra Las Palmas.",
+    "epoca": "antiguo"
   },
   {
     "id": 119,
@@ -2573,7 +3049,11 @@
       "profesordehistoria",
       "profedehistoria",
       "vegueta"
-    ]
+    ],
+    "anio": 1600,
+    "cuando": "s. XVI–XVII",
+    "resumen": "De dónde vienen cambao, millo, margullo o gaveta.",
+    "epoca": "antiguo"
   },
   {
     "id": 120,
@@ -2612,6 +3092,10 @@
       "bandama",
       "calderadebandama",
       "santabrigida"
-    ]
+    ],
+    "anio": 1520,
+    "cuando": "s. XVI",
+    "resumen": "Los flamencos que también hicieron Gran Canaria.",
+    "epoca": "antiguo"
   }
 ]

@@ -2,58 +2,91 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mapa · Historia para Gandules</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Mapa de la historia de Canarias · Historia para Gandules</title>
+  <meta name="description" content="121 vídeos de historia de Canarias, cada uno en el lugar donde pasó. Filtra por isla y por época, recorre la historia en orden o descubre qué pasó cerca de ti.">
+  <meta name="theme-color" content="#0A3440">
+  <link rel="canonical" href="https://henry94bt.github.io/historiaparagandul/site/mapa.html">
 
-  <!-- Tipografias con caracter (Google Fonts) -->
+  <!-- Vista previa al compartir (WhatsApp, redes, Slack…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Historia para Gandules">
+  <meta property="og:title" content="El mapa de la historia de Canarias">
+  <meta property="og:description" content="121 historias, cada una donde pasó. De la grieta que levantó las islas a ayer por la tarde.">
+  <meta property="og:url" content="https://henry94bt.github.io/historiaparagandul/site/mapa.html">
+  <meta property="og:image" content="https://henry94bt.github.io/historiaparagandul/site/img/og-mapa.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mapa de Canarias con 121 puntos de historia">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230A3440'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23C46E14'/%3E%3C/svg%3E">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Leaflet: la libreria del mapa -->
+  <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <!-- MarkerCluster: el plugin que agrupa marcadores cercanos -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
-
-  <!-- Nuestros estilos (despues de Leaflet para poder sobreescribirlo) -->
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/mapa.css">
 </head>
 <body>
 
+  <div id="mapa" aria-label="Mapa de Canarias con las historias"></div>
+
   <header class="cabecera">
-    <div class="marca">
-      <a href="index.html"><img class="logo-cabecera" src="img/logo.png" alt="Historia para Gandules"></a>
-      <p class="lema">Un mapa de la historia y la geografía de Canarias</p>
-    </div>
-    <a class="enlace-ig" href="https://www.instagram.com/historiaparagandules/" target="_blank" rel="noopener">
-      @historiaparagandules
-    </a>
+    <a href="index.html" class="marca"><img src="img/logo.png" alt="Historia para Gandules" width="110" height="50"></a>
+    <a class="ig" href="https://www.instagram.com/historiaparagandules/" target="_blank" rel="noopener">@historiaparagandules</a>
   </header>
 
-  <!-- Aqui el JS pintara un "chip" por cada categoria (filtro + leyenda) -->
-  <nav class="filtros" id="filtros" aria-label="Filtrar por categoría"></nav>
+  <!-- Panel: barra lateral en escritorio, hoja deslizante en móvil -->
+  <aside class="panel" id="panel" data-estado="asomo" aria-label="Historias">
+    <button class="asa" id="asa" type="button" aria-label="Mostrar u ocultar la lista"><span></span></button>
 
-  <!-- Isla, buscador y contador de historias visibles -->
-  <div class="barra-extra">
-    <label class="campo">
-      <span class="etiqueta-campo">Isla</span>
-      <select id="isla"><option value="todas">Todas las islas</option></select>
-    </label>
-    <label class="campo campo-buscar">
-      <span class="etiqueta-campo">Buscar</span>
-      <input id="buscar" type="search" placeholder="Un lugar, un personaje, una palabra…" autocomplete="off">
-    </label>
-    <span id="contador" class="contador" aria-live="polite"></span>
-  </div>
 
-  <!-- El contenedor del mapa. Leaflet necesita un div con id. -->
-  <div id="mapa"></div>
+    <!-- Vista de lista -->
+    <section class="vista" id="vista-lista">
+      <label class="buscar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="buscar" type="search" placeholder="Un pueblo, un personaje, un barco…" autocomplete="off" aria-label="Buscar historias">
+      </label>
 
-  <!-- Scripts de Leaflet ANTES que el nuestro, porque el nuestro los usa -->
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="js/mapa.js"></script>
+      <div class="linea" role="group" aria-label="Filtrar por época">
+        <div class="linea-titulo"><span>¿De qué época?</span><button type="button" id="epoca-todas" class="enlace">Todas</button></div>
+        <div class="linea-barra" id="epocas"></div>
+      </div>
 
+      <div class="acciones">
+        <button type="button" class="btn btn-calima" id="btn-ruta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c3-6 11-2 14-12"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/></svg>
+          Recorre la historia
+        </button>
+        <button type="button" class="btn btn-borde" id="btn-cerca">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          Cerca de mí
+        </button>
+      </div>
+
+      <div class="selects">
+        <label><span class="sr">Isla</span><select id="isla"><option value="">Todas las islas</option></select></label>
+        <label><span class="sr">Tema</span><select id="tema"><option value="">Todos los temas</option></select></label>
+      </div>
+
+      <p class="contador" id="contador" aria-live="polite"></p>
+      <ol class="lista" id="lista"></ol>
+    </section>
+
+    <!-- Vista de ficha -->
+    <section class="vista ficha" id="vista-ficha" hidden aria-live="polite"></section>
+  </aside>
+
+  <div class="aviso" id="aviso" role="status" hidden></div>
+
+  <noscript><p class="noscript">El mapa necesita JavaScript. Mientras tanto, los vídeos están en <a href="https://www.instagram.com/historiaparagandules/">Instagram</a>.</p></noscript>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
+  <script src="js/mapa.js" defer></script>
 </body>
 </html>

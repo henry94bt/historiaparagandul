@@ -64,3 +64,19 @@ como "no existe".
 **Solución:** importar la sesión desde el navegador (cookies de Firefox), que Instagram
 considera de confianza, en vez de la sesión creada por terminal.
 **Lección:** los mensajes de error no siempre dicen la verdad; hay que entender qué pasa por debajo.
+
+### 10. Mapa v2: época, ruta, enlaces por vídeo y hoja deslizante en móvil
+**Problema:** en móvil la cabecera y los filtros se comían un tercio de la pantalla, el
+logo blanco no se veía sobre fondo crema, el popup tapaba el mapa y el botón tenía texto
+azul sobre naranja. No había forma de compartir un vídeo concreto ni de ver la historia por épocas.
+**Solución:**
+- `pipeline/epocas.csv` (revisado a mano) + `pipeline/enriquecer_epocas.py` añaden a
+  `reels.json` `anio`, `cuando`, `resumen` y `epoca`. Hay que volver a ejecutarlo después
+  de `generar_json.py`.
+- `pipeline/generar_fichas.py` crea miniaturas (`img/mini/`), la imagen de vista previa
+  (`img/og-mapa.png`), una tarjeta por vídeo (`img/og/`) y una página mínima por vídeo
+  (`v/<id>.html`) con su propio og:image que redirige a `mapa.html?v=<id>`.
+- Mapa reescrito sin frameworks: panel lateral en escritorio, hoja deslizante en móvil,
+  línea temporal, ruta cronológica, «cerca de mí» y ficha con el vídeo incrustado.
+**Lección:** GitHub Pages es estático y WhatsApp no ejecuta JavaScript: si cada vídeo
+necesita su propia vista previa, necesita su propia página.
