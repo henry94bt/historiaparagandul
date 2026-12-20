@@ -80,3 +80,11 @@ azul sobre naranja. No había forma de compartir un vídeo concreto ni de ver la
   línea temporal, ruta cronológica, «cerca de mí» y ficha con el vídeo incrustado.
 **Lección:** GitHub Pages es estático y WhatsApp no ejecuta JavaScript: si cada vídeo
 necesita su propia vista previa, necesita su propia página.
+
+### 11. Juegos con los vídeos
+Sección `site/juegos/` con cuatro juegos estáticos (sin cuentas ni cookies; récords en
+localStorage): test de 10 preguntas, «¿Qué fue antes?», línea del tiempo y «¿Dónde pasó?»
+(sustituye a `juego.html`, que ahora redirige). Las preguntas escritas a mano están en
+`site/data/preguntas.json`, cada una con el `id` del vídeo del que sale; el resto se genera
+con `anio`, `cuando`, `epoca` e isla. Las fechas aproximadas («s. XVI») solo se comparan con
+otras si hay al menos 60 años de diferencia, para no pedir imposibles.

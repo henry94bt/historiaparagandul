@@ -84,6 +84,37 @@ def og_mapa(reels):
     d.text((60, 548), "De antes de la conquista a hoy", font=fuente("Regular", 18), fill=(150, 214, 214, 200))
     im.save(SITE / "img" / "og-mapa.png", optimize=True)
 
+JUEGOS = {
+    "juegos": ("JUEGOS", ["¿Cuánto sabes de", "la historia de", "Canarias?"], "Cuatro juegos con los vídeos de @historiaparagandules"),
+    "test": ("//01 · TEST", ["Test de historia", "canaria"], "10 preguntas sacadas de los vídeos"),
+    "antes": ("//02 · RACHA", ["¿Qué fue", "antes?"], "Dos historias. ¿Cuál pasó primero?"),
+    "cronologia": ("//03 · CRONOLOGÍA", ["Línea del", "tiempo"], "Coloca cada historia en su sitio"),
+    "donde": ("//04 · MAPA", ["¿Dónde pasó?"], "Clava la historia en el mapa"),
+}
+
+def og_juegos(reels):
+    for clave, (etiqueta, lineas, sub) in JUEGOS.items():
+        im = Image.new("RGB", (W, H), OCEANO)
+        d = ImageDraw.Draw(im, "RGBA")
+        # mosaico de miniaturas a la derecha
+        fotos = [r for r in reels if r["id"] % 7 == len(clave) % 7][:9] or reels[:9]
+        lado, x0, y0 = 176, 640, 46
+        for k, r in enumerate(fotos[:9]):
+            f = Image.open(SITE / r["imagen"]).convert("RGB")
+            l = min(f.size); f = f.crop(((f.width - l) // 2, (f.height - l) // 2, (f.width + l) // 2, (f.height + l) // 2)).resize((lado, lado), Image.LANCZOS)
+            im.paste(f, (x0 + (k % 3) * (lado + 10), y0 + (k // 3) * (lado + 10)))
+        d.rectangle([x0 - 10, 0, W, H], fill=(10, 52, 64, 110))
+        x = 60
+        for k, (n, c) in enumerate(EPOCAS.values()):
+            d.rounded_rectangle([x, 56, x + 78, 66], 4, fill=c if c != OCEANO else AGUA); x += 86
+        d.text((60, 110), etiqueta, font=fuente("SemiBold", 26), fill=AGUA)
+        y = 160
+        for l in lineas:
+            d.text((60, y), l, font=fuente("Bold", 64), fill=ARENA); y += 76
+        d.text((60, y + 16), sub, font=fuente("Regular", 26), fill=AGUA)
+        lg = logo(64); im.paste(lg, (60, H - 64 - 50), lg)
+        im.save(SITE / "img" / f"og-{clave}.png", optimize=True)
+
 def og_video(r):
     im = Image.new("RGB", (W, H), OCEANO)
     foto = Image.open(SITE / r["imagen"]).convert("RGB")
@@ -173,6 +204,7 @@ def main():
     reels = json.loads((SITE / "data" / "reels.json").read_text(encoding="utf-8"))
     for r in reels: r["isla"] = isla_de(r)
     og_mapa(reels)
+    og_juegos(reels)
     (SITE / "v").mkdir(exist_ok=True)
     for r in reels:
         miniatura(r)
